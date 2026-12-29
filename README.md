@@ -1,1 +1,2 @@
-Learning Git and GitHub
+Learning Git and GitHub 
+Git Fetch and Git Pull
